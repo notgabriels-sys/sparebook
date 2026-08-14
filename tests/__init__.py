@@ -1,0 +1,1 @@
+"""Sparebook tests."""

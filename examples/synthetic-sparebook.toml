@@ -1,0 +1,51 @@
+[plan]
+title = "Synthetic live fallback study"
+review_note = "Fictional declarations only; all fallback and performance status remains unverified."
+
+[[items]]
+id = "primary-sequencer"
+label = "Synthetic primary sequencer"
+category = "sequencer"
+criticality = "critical"
+declared_pack_status = "declared_packed"
+notes = "Fictional item declaration only."
+
+[[items]]
+id = "backup-sequencer"
+label = "Synthetic backup sequencer"
+category = "sequencer"
+criticality = "routine"
+declared_pack_status = "declared_packed"
+notes = "Fictional item declaration only."
+
+[[items]]
+id = "primary-mixer"
+label = "Synthetic primary mixer"
+category = "mixer"
+criticality = "critical"
+declared_pack_status = "declared_packed"
+notes = "Fictional item declaration only."
+
+[[items]]
+id = "backup-mixer"
+label = "Synthetic backup mixer"
+category = "mixer"
+criticality = "routine"
+declared_pack_status = "declared_not_packed"
+notes = "Fictional item declaration only."
+
+[[fallbacks]]
+id = "sequencer-backup"
+primary_item_id = "primary-sequencer"
+fallback_item_id = "backup-sequencer"
+declared_relationship = "backup"
+availability = "declared_available"
+notes = "Fictional fallback declaration only."
+
+[[fallbacks]]
+id = "mixer-substitute"
+primary_item_id = "primary-mixer"
+fallback_item_id = "backup-mixer"
+declared_relationship = "substitute"
+availability = "declared_unknown"
+notes = "Fictional fallback declaration only."
